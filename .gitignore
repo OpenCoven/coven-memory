@@ -21,3 +21,4 @@ output/
 !.env.example
 /docs/superpowers
 .psyche*
+.DS_Store
