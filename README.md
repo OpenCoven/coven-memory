@@ -1,5 +1,7 @@
 # coven-memory
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/workspace.svg" width="100%" alt="" />
+
 Local-first dashboard for browsing and reading familiar memory.
 
 The authoritative memory crate, storage, indexing, and path resolution remain
